@@ -4,7 +4,7 @@
 # Don't edit this file: to hide a wrong institution, add its name under
 # "Hide these co-author institutions" in the editing panel (Collaborations).
 metadata:
-  last_updated: "2026-11-26"
+  last_updated: "2026-11-30"
   source: "OpenAlex"
   papers_found: 33
   papers_total: 34
