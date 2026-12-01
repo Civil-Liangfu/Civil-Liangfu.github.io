@@ -2,110 +2,116 @@
 # Filled in AUTOMATICALLY twice a week by the "Update publications and citations"
 # workflow (bin/update_citations.py). There is no need to edit this file.
 metadata:
-  last_updated: "2026-11-30"
-  source: "OpenAlex"
-  source_url: "https://orcid.org/0000-0003-0877-1734"
+  last_updated: "2026-12-01"
+  source: "Google Scholar"
+  source_url: "https://scholar.google.com/citations?user=Jx-_4dwAAAAJ"
 totals:
-  citations: 863
+  citations: 945
   h_index: 13
-  i10_index: 14
+  i10_index: 13
 papers:
+  dan2026review:
+    citations: 0
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:-_dYPAW6P2MC"
   dan2026marker:
     citations: 1
-    url: "https://openalex.org/works/W7196965923"
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:Fu2w8maKXqMC"
   dan2026novel:
     citations: 0
-    url: "https://openalex.org/works/W7213459579"
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:35r97b3x0nAC"
   ge2026end:
     citations: 0
-    url: "https://openalex.org/works/W7167909264"
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:W5xh706n7nkC"
   liao2026frequency:
     citations: 0
-    url: "https://openalex.org/works/W7203903505"
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:evX43VCCuoAC"
   ge2026proactive:
     citations: 0
-    url: "https://openalex.org/works/W7203941814"
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:2KloaMYe4IUC"
   hu2026fusing:
     citations: 0
-    url: "https://openalex.org/works/W7203947590"
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:tzM49s52ZIMC"
   chen2026stream:
     citations: 0
-    url: "https://openalex.org/works/W7203883858"
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:_Re3VWB3Y0AC"
+  nuraliyev2026bayesian:
+    citations: 0
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:ZfRJV9d4-WMC"
   lei2026damage:
     citations: 0
-    url: "https://openalex.org/works/W7203878529"
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:tKAzc9rXhukC"
   liao2026solving:
     citations: 0
-    url: "https://openalex.org/works/W7203881811"
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:7T2F9Uy0os0C"
   hu2026vision:
     citations: 0
-    url: "https://openalex.org/works/W7203930959"
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:NJ774b8OgUMC"
   luleci2026latent:
     citations: 0
-    url: "https://openalex.org/works/W7165856438"
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:_Ybze24A_UAC"
   singh2026digital:
     citations: 1
-    url: "https://openalex.org/works/W7160411238"
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:JQOojiI6XY0C"
   luleci2026physics:
     citations: 1
-    url: "https://openalex.org/works/W7162781493"
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:uLbwQdceFCQC"
   ge2026viv:
     citations: 1
-    url: "https://openalex.org/works/W7156326375"
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:UHK10RUVsp4C"
   dan2025physics:
-    citations: 11
-    url: "https://openalex.org/works/W4415913652"
+    citations: 8
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:tkaPQYYpVKoC"
   dan2025gaussian:
-    citations: 3
-    url: "https://openalex.org/works/W4413228521"
+    citations: 5
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:Mojj43d5GZwC"
   dan2025novel:
     citations: 3
-    url: "https://openalex.org/works/W4413963836"
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:AXPGKjj_ei8C"
   ge2025advanced:
-    citations: 51
-    url: "https://openalex.org/works/W4393156220"
+    citations: 58
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:tOudhMTPpwUC"
   ge2025deep:
-    citations: 59
-    url: "https://openalex.org/works/W4405839419"
+    citations: 64
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:eJXPG6dFmWUC"
   barbosh2024automated:
-    citations: 16
-    url: "https://openalex.org/works/W4401501012"
+    citations: 17
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:sSrBHYA8nusC"
   ge2024domain:
-    citations: 1
-    url: "https://openalex.org/works/W4402480169"
+    citations: 0
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:8AbLer7MMksC"
   ge2024structural:
     citations: 0
-    url: "https://openalex.org/works/W4402480166"
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:geHnlv5EZngC"
   ge2024drone:
     citations: 0
-    url: "https://openalex.org/works/W4415184623"
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:Y5dfb0dijaUC"
   ge2024domainb:
-    citations: 83
-    url: "https://openalex.org/works/W4391938747"
+    citations: 84
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:1sJd4Hv_s6UC"
   ge2024benchmark:
-    citations: 15
-    url: "https://openalex.org/works/W4388829926"
+    citations: 16
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:b0M2c_1WBrUC"
   yu2023time:
-    citations: 20
-    url: "https://openalex.org/works/W4377157995"
+    citations: 24
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:O3NaXMp0MMsC"
   ge2023improved:
-    citations: 38
-    url: "https://openalex.org/works/W4379191876"
+    citations: 35
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:RGFaLdJalmkC"
   ge2023bridge:
-    citations: 65
-    url: "https://openalex.org/works/W4372262504"
+    citations: 71
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:GnPB-g6toBAC"
   ge2022intelligent:
-    citations: 41
-    url: "https://openalex.org/works/W4210266677"
+    citations: 42
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:RHpTSmoSYBkC"
   dan2021digital:
-    citations: 141
-    url: "https://openalex.org/works/W4205908782"
+    citations: 167
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:LkGwnXOMwfcC"
   ge2020accurate:
-    citations: 129
-    url: "https://openalex.org/works/W3088297561"
+    citations: 143
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:d1gkVwhDpl0C"
   ge2020real:
-    citations: 39
-    url: "https://openalex.org/works/W3008133934"
+    citations: 45
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:u5HHmVD_uO8C"
   dan2019identification:
-    citations: 144
-    url: "https://openalex.org/works/W2945932553"
+    citations: 159
+    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:u-x6o8ySG0sC"
