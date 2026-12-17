@@ -2,13 +2,13 @@
 # Filled in AUTOMATICALLY twice a week by the "Update publications and citations"
 # workflow (bin/update_citations.py). There is no need to edit this file.
 metadata:
-  last_updated: "2026-12-07"
+  last_updated: "2026-12-17"
   source: "Google Scholar"
   source_url: "https://scholar.google.com/citations?user=Jx-_4dwAAAAJ"
 totals:
-  citations: 951
-  h_index: 13
-  i10_index: 14
+  citations: 808
+  h_index: 12
+  i10_index: 12
 papers:
   dan2026review:
     citations: 0
@@ -58,9 +58,6 @@ papers:
   ge2026viv:
     citations: 1
     url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:UHK10RUVsp4C"
-  dan2025physics:
-    citations: 10
-    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:tkaPQYYpVKoC"
   dan2025gaussian:
     citations: 5
     url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:Mojj43d5GZwC"
@@ -71,7 +68,7 @@ papers:
     citations: 59
     url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:tOudhMTPpwUC"
   ge2025deep:
-    citations: 65
+    citations: 68
     url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:eJXPG6dFmWUC"
   barbosh2024automated:
     citations: 17
@@ -86,7 +83,7 @@ papers:
     citations: 0
     url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:Y5dfb0dijaUC"
   ge2024domainb:
-    citations: 86
+    citations: 90
     url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:1sJd4Hv_s6UC"
   ge2024benchmark:
     citations: 16
@@ -95,20 +92,17 @@ papers:
     citations: 24
     url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:O3NaXMp0MMsC"
   ge2023improved:
-    citations: 35
+    citations: 36
     url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:RGFaLdJalmkC"
   ge2023bridge:
-    citations: 71
+    citations: 72
     url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:GnPB-g6toBAC"
   ge2022intelligent:
     citations: 42
     url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:RHpTSmoSYBkC"
   dan2021digital:
-    citations: 166
+    citations: 167
     url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:LkGwnXOMwfcC"
-  ge2020accurate:
-    citations: 143
-    url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:d1gkVwhDpl0C"
   ge2020real:
     citations: 46
     url: "https://scholar.google.com/citations?view_op=view_citation&user=Jx-_4dwAAAAJ&citation_for_view=Jx-_4dwAAAAJ:u5HHmVD_uO8C"
